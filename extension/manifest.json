@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "DigiSafe Nest 3D Guard",
+  "version": "2.0.0",
+  "description": "DigiSafe Nest local browsing safety layer.",
+  "permissions": [
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*",
+    "http://localhost:5000/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
